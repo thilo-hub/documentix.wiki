@@ -27,6 +27,7 @@ Things that are not so great (yet):
  Easy setup  ( it needs perl, tesseract (>3.0.4), libpoppler, ghostscript, LibreOffice and some perl-modules)
  Mostly OS independance ( BSD/Linux/Windows/OSX )  
  Scanner support: It only talks to cannon mx870 like scanners with a SMB shared drive...
+ Only PDF, msword and mspowerpoint is currently handled (using libreoffice). It should handle the ANY file too.
 
 Planned features:
 I'd love to make a dockers image,
