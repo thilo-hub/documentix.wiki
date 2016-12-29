@@ -18,7 +18,7 @@ Documentix,
   - View the document in the web-browser,  
   - Be able to add documents using Drag&Drop or batch-scan directories.  
   - Contact your scanner and fetch new documents  
-
+![Dcoumentix](https://github.com/thilo-hub/documentix/raw/master/Documentation/main-page.png)
 ** This is what Documentix already does!
 
 Things that are not so great (yet):
