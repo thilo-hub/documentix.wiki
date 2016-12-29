@@ -4,20 +4,20 @@ Welcome to the documentix wiki!
 
 This program is intended to provide a functionality that some other commercial packages do:
 
-Google:   finds documents for you,  but not on your machine - It (for good reasons) does not know them.
-Foxit/Adobe:  Shows documents but does not really keep a usable database of all your files
-Spotlight:  Well, does most of the things I need, but does not run on Unix servers, and the database is closed.
+Google:   finds documents for you,  but not on your machine - It (for good reasons) does not know them.  
+Foxit/Adobe:  Shows documents but does not really keep a usable database of all your files  
+Spotlight:  Well, does most of the things I need, but does not run on Unix servers, and the database is closed.  
 
 
 Documentix, 
-  Shall keep a database of documents,
-  Ensure the "image-only" documents are run through OCR and a searchable document is loaded in the database,
-  Auto-classify the documents,
-  Allow you to set cloud-tags to further group them,
-  Search the database and present the results in a neat page (endless scrolling, tool-tip that highlights the search phrase,
-  View the document in the web-browser,
-  Be able to add documents using Drag&Drop or batch-scan directories.
-  Contact your scanner and fetch new documents
+  Shall keep a database of documents,  
+  Ensure the "image-only" documents are run through OCR and a searchable document is loaded in the database,  
+  Auto-classify the documents,  
+  Allow you to set cloud-tags to further group them,  
+  Search the database and present the results in a neat page (endless scrolling, tool-tip that highlights the search phrase,  
+  View the document in the web-browser,  
+  Be able to add documents using Drag&Drop or batch-scan directories.  
+  Contact your scanner and fetch new documents  
 
 -- This is what Documentix already does.
 
