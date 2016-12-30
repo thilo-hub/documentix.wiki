@@ -32,7 +32,7 @@ Things that are not so great (yet):
 Planned features:
 I'd love to make a dockers image,
 Dropping documents on the drop-zone, shall allow a pop-up that enables manual classification,
-People that try it and give feedback.
-
+People that try it and give feedback.  
+A preference pane is missing
 
 
