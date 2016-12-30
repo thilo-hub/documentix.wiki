@@ -9,7 +9,7 @@ Foxit/Adobe:  Shows documents but does not really keep a usable database of all 
 Spotlight:  Well, does most of the things I need, but does not run on Unix servers, and the database is closed.  
 
 
-Documentix (#howitworks),   
+Documentix ([[howitworks]]),   
   - Shall keep a database of documents,  
   - Ensure the "image-only" documents are run through OCR and a searchable document is loaded in the database,  
   - Auto-classify the documents,  
