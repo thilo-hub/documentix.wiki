@@ -11,7 +11,7 @@ and a cacheing db (/tmp/doc_cache.db) - images are cached
    - interfaces to external tools  (on the todo list to refactor)
    - interface with popfile for classification
 
-###The web-server ( a top-level ) perl script client_server.pl  (multithreaded)
+###The web-server ( a top-level ) perl script client_server.pl  (multithreaded) ([[debug]])
 
 ###Some perl modules that provide service to the web-server:
 
